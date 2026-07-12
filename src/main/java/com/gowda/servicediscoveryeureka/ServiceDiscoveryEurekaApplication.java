@@ -11,5 +11,4 @@ public class ServiceDiscoveryEurekaApplication {
     public static void main(String[] args) {
         SpringApplication.run(ServiceDiscoveryEurekaApplication.class, args);
     }
-
 }
